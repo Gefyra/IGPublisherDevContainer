@@ -64,7 +64,7 @@ Im neuen Repository unter **Settings → Pages** als Quelle den Branch `gh-pages
 
 6. **Bericht prüfen.** `output/qa.html` enthält sämtliche Validierungsmeldungen und sollte vor jeder Weitergabe gelesen werden.
 
-**IG auf Deutsch?** Der IG Publisher geht von Englisch aus und erzeugt seine eigenen Texte — Überschriften, Beschriftungen, Tabellenköpfe — auf Englisch. Zum Umstellen in `sushi-config.yaml` `parameters:` und die Zeile `i18n-default-lang: de` darunter einkommentieren. Andere Sprachcodes funktionieren genauso.
+**IG in einer anderen Sprache?** Der IG ist auf Deutsch eingestellt: `i18n-default-lang: de` unter `parameters:` in `sushi-config.yaml` sagt dem IG Publisher, in welcher Sprache der IG geschrieben ist, und der Publisher erzeugt seine eigenen Texte — Überschriften, Beschriftungen, Tabellenköpfe — in dieser Sprache. Für Englisch beide Zeilen auskommentieren, Englisch ist der Standard des Publishers. Für andere Sprachen den Code ändern.
 
 Einstieg in FHIR Shorthand: [FSH School](https://fshschool.org/).
 
