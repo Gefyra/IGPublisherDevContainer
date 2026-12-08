@@ -1,24 +1,24 @@
 ### Package
 
-The [FHIR package](../package.tgz) of this guide, for validators and tools that load IGs as dependencies.
+Das [FHIR-Package](../package.tgz) dieses Leitfadens, für Validatoren und Werkzeuge, die IGs als Abhängigkeiten laden.
 
-### Definitions and examples
+### Definitionen und Beispiele
 
-- Definitions: [JSON](../definitions.json.zip) · [XML](../definitions.xml.zip)
-- Examples: [JSON](../examples.json.zip) · [XML](../examples.xml.zip)
+- Definitionen: [JSON](../definitions.json.zip) · [XML](../definitions.xml.zip)
+- Beispiele: [JSON](../examples.json.zip) · [XML](../examples.xml.zip)
 
-### For AI tools
+### Für KI-Werkzeuge
 
-[ai.zip](ai.zip) contains this guide's pages and resource definitions as Markdown, indexed by an `llms.txt`, for use with large language models.
+[ai.zip](ai.zip) enthält die Seiten und Ressourcendefinitionen dieses Leitfadens als Markdown, mit einer `llms.txt` als Index, zur Verwendung mit großen Sprachmodellen.
 
-### Dependencies
+### Abhängigkeiten
 
 {% include dependency-table.xhtml %}
 
-### Cross Version Analysis
+### Versionsübergreifende Analyse
 
 {% include cross-version-analysis.xhtml %}
 
-### IP Statements
+### IP-Statements
 
 {% include ip-statements.xhtml %}

@@ -1,3 +1,3 @@
 ## SchulungsIG
 
-Feel free to modify this index page with your own awesome content!
+Diese Startseite ist ein Platzhalter. Hier gehört die Einführung in den eigenen Leitfaden hin.

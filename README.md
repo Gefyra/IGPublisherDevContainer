@@ -64,7 +64,7 @@ In your new repository, go to **Settings → Pages** and set the source to the `
 
 6. **Read the report.** `output/qa.html` lists every validation message. It is the file to check before sharing anything.
 
-**Writing in German?** The IG Publisher assumes English and renders the text it generates — headings, labels, table headers — in English. To switch, uncomment `parameters:` and the `i18n-default-lang: de` line beneath it in `sushi-config.yaml`. Other language codes work the same way.
+**Writing in another language?** The IG is set to German: `i18n-default-lang: de` under `parameters:` in `sushi-config.yaml` tells the IG Publisher which language the IG is written in, and the publisher renders the text it generates — headings, labels, table headers — in that language. For English, comment out both lines, since English is the publisher's default. For any other language, change the code.
 
 New to FHIR Shorthand? [FSH School](https://fshschool.org/) is the place to learn it.
 
