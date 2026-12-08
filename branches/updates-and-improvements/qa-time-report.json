@@ -1,0 +1,202 @@
+{
+  "date" : "Tue, 08 Dec, 2026 10:11:49 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-info.gefyra.training.json",
+    "size" : 1999,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 51,
+      "length" : 16
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 53,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 53,
+      "length" : 66
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 2428
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 78
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 73
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-PatientExample.json",
+    "size" : 258,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 51,
+      "length" : 4
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 53,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 17
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-MyPatient.json",
+    "size" : 606,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 51,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 51,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 51,
+      "length" : 64
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 53,
+      "length" : 95
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 861
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 90
+    },
+    {
+      "activity" : "generate2",
+      "start" : 59,
+      "length" : 1113
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 517
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 65,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 69,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 93,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1107
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 113,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changelog.md",
+    "size" : 24
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 708,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
+  }]
+}

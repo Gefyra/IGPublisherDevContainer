@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="67062733-2591-40f0-87fc-781b74c4e42f"/>
+  <meta>
+    <lastUpdated value="2026-12-08T10:11:49.238+00:00"/>
+  </meta>
+  <type value="collection"/>
+</Bundle>

@@ -1,0 +1,20 @@
+{
+  "url" : "http://gefyra.info/training/ImplementationGuide/info.gefyra.training",
+  "name" : "SchulungsIG",
+  "title" : "Schulungs-IG",
+  "description" : "Beispiel-Implementation-Guide als Ausgangspunkt für eigene FHIR-Profile mit SUSHI und dem IG Publisher",
+  "status" : "draft",
+  "package-id" : "info.gefyra.training",
+  "ig-ver" : "0.1.0",
+  "date" : "Mon, 07 Dec, 2026 16:27:23 +0000",
+  "dateISO8601" : "2026-12-07T16:27:23+00:00",
+  "errs" : 0,
+  "warnings" : 3,
+  "hints" : 3,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 740345560
+}
